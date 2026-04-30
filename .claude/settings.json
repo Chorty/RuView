@@ -119,6 +119,18 @@
     "type": "command",
     "command": "node \"$CLAUDE_PROJECT_DIR/.claude/helpers/statusline.cjs\""
   },
+  "plugins": {
+    "caveman": {
+      "source": "JuliusBrussee/caveman",
+      "mcp": "caveman"
+    }
+  },
+  "mcpServers": {
+    "caveman": {
+      "command": "npx",
+      "args": ["-y", "caveman"]
+    }
+  },
   "permissions": {
     "allow": [
       "Bash(npx @claude-flow*)",
